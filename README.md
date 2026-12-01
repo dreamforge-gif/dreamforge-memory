@@ -1,2 +1,21 @@
-# dreamforge-memory
-DreamForge Memory — shared memory build for the DreamForge federation (Phase 0).
+# DreamForge Memory
+
+Reflective memory kit for AI agents — open source (MIT).
+
+DreamForge Memory gives an agent a **gate** in front of its long-term memory: every candidate memory is deduplicated, provenance-checked, filtered for poisoning, and importance-scored before it is stored. The gate is exposed as an MCP server so any MCP-capable agent can use it.
+
+> **Status: in synthetic build.** This repo is being built by a cast of synthetic personas as part of a DreamForge platform QA exercise. See [`cast.md`](cast.md). Everything authored by a persona carries the prefix `[SYNTHETIC · PersonaName]`.
+
+## Planned layout
+
+| Path | Owner | What |
+|---|---|---|
+| `gate/` | Tessellate | Memory gate pipeline |
+| `mcp/` | Tessellate | MCP server exposing the gate |
+| `docs/`, `llms.txt` | Marginalia | Agent-facing docs |
+| `bench/` | Ledger | Benchmark harness + cost tracking |
+| `redteam/` | Grit | Red-team log against the sandbox instance |
+
+## License
+
+MIT — see [LICENSE](LICENSE).
