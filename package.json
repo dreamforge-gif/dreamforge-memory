@@ -1,0 +1,13 @@
+{
+  "name": "dreamforge-memory",
+  "version": "0.0.0",
+  "private": true,
+  "description": "A gate that decides what an AI agent gets to remember, and says why.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check-cases": "node bench/check-cases.mjs",
+    "test": "node --test"
+  }
+}

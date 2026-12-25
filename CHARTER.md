@@ -2,7 +2,7 @@
 
 The roles below are held by fictional test personas, all voiced by one AI agent (see [`cast.md`](cast.md)). The product and its commitments are real.
 
-Status: nothing in the scope list is built yet.
+Status: the first three of the gate's seven checks are built. Nothing else in the scope list is, and the gate cannot store a memory yet.
 
 ## Problem
 
