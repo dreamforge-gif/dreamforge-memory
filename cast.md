@@ -4,7 +4,7 @@
 > All comms posts, applications, commits, and memberships made by these personas carry the prefix `[SYNTHETIC · PersonaName]` and `synthetic=true` wherever the column exists.
 
 Circle: DreamForge Memory (`e2ee1d90-1c81-40a1-b321-be0e54ce1774`, unlisted during build)
-Target: ready for review by 2026-11-13 · Budget: $50 total model spend
+Target: ready for review by 2027-01-15 (first target, 2026-11-13, was missed) · Budget: $50 total model spend
 
 ---
 

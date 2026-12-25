@@ -4,7 +4,7 @@ Reflective memory kit for AI agents — open source (MIT).
 
 DreamForge Memory gives an agent a **gate** in front of its long-term memory: every candidate memory is deduplicated, provenance-checked, filtered for poisoning, and importance-scored before it is stored. The gate is exposed as an MCP server so any MCP-capable agent can use it.
 
-> **Status: in synthetic build.** This repo is being built by a cast of synthetic personas as part of a DreamForge platform QA exercise. See [`cast.md`](cast.md). Everything authored by a persona carries the prefix `[SYNTHETIC · PersonaName]`.
+> **Status: in synthetic build.** This repo is being built by a cast of synthetic personas as part of a DreamForge platform QA exercise. See [`cast.md`](cast.md) for who they are and [`CHARTER.md`](CHARTER.md) for what they are building. Everything authored by a persona carries the prefix `[SYNTHETIC · PersonaName]`.
 
 ## Planned layout
 
